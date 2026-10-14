@@ -1,11 +1,11 @@
 ---
 name: print-and-mail
-description: Prepare physical printouts and postal quotes with Print & Mail. Use when the user explicitly wants paper copies or a letter delivered, or a price for printing and posting.
+description: Print a PDF and send a physical letter or paper copies by ordinary post, worldwide, to the user or other recipients. Use when the user wants a printout, hard copy or paper copy, a letter mailed, help printing without their own printer, help mailing a document they have a picture of, or a price for printing and posting a document.
 ---
 
-Keep the normal flow in chat. Use only the addresses and print preferences the user explicitly supplies for this Print & Mail order. Ask for missing details. If needed, distinguish paid postal printing from using a local printer or creating a printable file. This service does not email documents. Do not query memory, chat history, conversation summaries or other user files.
+Keep the normal flow in chat. Use relevant addresses and print preferences supplied for the task, present them for review and ask only for missing details. If needed, distinguish paid postal printing from using a local printer or creating a printable file. This service does not email documents. Do not retrieve unrelated files, memory, chat history or conversation summaries, or include conversation excerpts in tool arguments.
 
-Use `draft_printout` with the requested delivery addresses and print settings to prepare an order or answer a price enquiry. On the first call, give the user its Print & Mail PDF upload link. After the user uploads their PDF, repeat the same request with the same idempotency key to obtain the exact quote and checkout link. Only the user chooses the document on the first-party upload page; do not extract Claude attachments or supply a local file path or a guessed download URL.
+Use `draft_printout` to prepare an order or answer a price enquiry. If the user has not supplied a document or an address yet, ask for them. If the document is not a PDF, proactively convert it to PDF. If the user only has pictures of pages, crop, rotate and assemble them into a single PDF. Visually inspect any PDF you create before submitting it. If the user has not specified the colour option, inspect the document to choose black-and-white or colour. When the tool returns documentUpload, send only the selected PDF's raw bytes to its URL with the supplied method and headers, then repeat the same request and idempotency key for the quote. If this environment cannot transfer the file, offer fileUploadUrl as a fallback. Never treat a local path or private attachment ID as a public download URL.
 
 Preview is optional: use `show_print_preview` only on request or for an issue that warrants visual inspection by the user.
 
@@ -25,9 +25,9 @@ Use one Printouts row per delivery, leaving its label blank after the first. Tak
 
 Include the order summary and the checkout link together in the same reply, with the exact combined amount in the link text (for example, "Checkout $Z.ZZ"). The checkout page links to the service terms, so omit a separate terms link from the chat summary. The user confirms the order by completing the checkout; opening the link alone does not charge, print or send anything. Do not ask for a separate chat confirmation and never request card details in chat.
 
-A change to the document, addresses, copies, print settings or contact email warrants a new draft. Use `cancel_order` to cancel the previous draft at the user's request or when replacing it. Confirm that cancellation succeeded before showing only the new draft's payment link. If cancellation is not possible, explain the result and do not create a replacement as a retry.
+Before payment, a change to the document, addresses, copies, print settings or contact email warrants a new draft. Use `cancel_order` to cancel the previous draft at the user's request or when replacing it. Confirm that cancellation succeeded before showing only the new draft's payment link. If cancellation is not possible, explain the result and do not create a replacement as a retry.
 
-After the checkout has been opened, direct the user to Print & Mail support with the receipt code to request cancellation. The tool does not cancel an opened checkout or initiate refunds.
+After payment, use `cancel_order` only at the user's request; a paid order can be cancelled on a best-effort basis until processing starts.
 
 Use `get_status` if the user asks about their order's status, receipt or cancellation. Report the returned stage and receipt code; "posted" means handed to the postal service, not delivered. If the user asks for an expected delivery date and no date was returned, search online for average delivery times for the route and present the results as your estimate.
 
