@@ -1,0 +1,14 @@
+{
+  "name": "print-and-mail",
+  "version": "1.0.0",
+  "description": "Print PDF documents and mail physical letters or paper copies to yourself or another recipient, with ordinary postal delivery to most countries worldwide.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "displayName": "Print & Mail",
+  "author": {
+    "name": "Print & Mail",
+    "email": "hello@exomem.io"
+  },
+  "homepage": "https://print.exomem.io",
+  "license": "LicenseRef-Print-and-Mail"
+}

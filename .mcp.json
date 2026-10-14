@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "print-and-mail": {
+      "type": "http",
+      "url": "https://claude.print.exomem.io/mcp"
+    }
+  }
+}
