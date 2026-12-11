@@ -4,7 +4,7 @@ Print documents or send a letter online, worldwide. No printer needed. Choose yo
 
 ## Getting started
 
-Connect Print & Mail once to use it across chats. Keep your receipt code so we can help you find an order if you reconnect.
+Connect Print & Mail once to use it across chats.
 
 Give Claude a document, the delivery address(es), and ask for a number of copies in color or black and white. Open the private upload link, choose your PDF and select **Prepare printout**. Once the page confirms the PDF is ready, return to Claude and say **Continue**. You can then review the quote, ask for a print preview, or open checkout.
 
