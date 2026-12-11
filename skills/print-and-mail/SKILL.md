@@ -29,6 +29,6 @@ Before payment, a change to the document, addresses, copies, print settings or c
 
 After payment, use `cancel_order` only at the user's request; a paid order can be cancelled on a best-effort basis until processing starts.
 
-Use `get_status` if the user asks about their order's status, receipt or cancellation. Report the returned stage and receipt code; "posted" means handed to the postal service, not delivered. If the user asks for an expected delivery date and no date was returned, search online for average delivery times for the route and present the results as your estimate.
+Use `get_status` if the user asks about their order's status, receipt or cancellation. Report the returned stage and receipt code; "posted" means handed to the postal service, not delivered.
 
 Use `report_issue` once for each distinct tool error, blocked tool call or upload, and tell the user whether it was recorded. Keep reports free of private material: do not include document content, postal addresses, email addresses, payment details, credentials or file URLs. If submission status is uncertain, call `get_status` and explain what remains unknown. Do not create another order as a retry.

@@ -16,6 +16,8 @@ Give Claude the delivery address, number of copies and print preferences. Open t
 - Can you print and post this letter to the recipient’s address.
 - How much would it cost to print this and mail it abroad?
 
+[Claude connector privacy policy](https://github.com/WilliamNurmi/print-and-mail-claude#privacy)
+
 ## Privacy
 
 Print & Mail receives the order details you provide and the PDF you select on its upload page. The upload link lasts one day and stops working if the connection is revoked. Print & Mail encrypts order details and prepared documents. Unpaid files are normally deleted one day after drafting. An open payment link can extend that period. Stripe processes checkout. In this test environment the document stays with Print & Mail.

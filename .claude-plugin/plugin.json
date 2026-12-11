@@ -1,6 +1,6 @@
 {
   "name": "print-and-mail",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Print PDF documents and mail physical letters or paper copies to yourself or another recipient, with ordinary postal delivery to most countries worldwide.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
@@ -10,6 +10,20 @@
     "email": "hello@exomem.io"
   },
   "homepage": "https://print.exomem.io",
-  "privacyPolicyUrl": "https://github.com/WilliamNurmi/print-and-mail-claude#privacy",
-  "license": "LicenseRef-Print-and-Mail"
+  "license": "LicenseRef-Print-and-Mail",
+  "keywords": [
+    "print and mail",
+    "send a letter online",
+    "print and post",
+    "PDF printing",
+    "document printing",
+    "mail a letter",
+    "postal delivery",
+    "paper copies",
+    "printouts",
+    "no printer",
+    "mail this for me",
+    "international mail"
+  ],
+  "repository": "https://github.com/WilliamNurmi/print-and-mail-claude"
 }
