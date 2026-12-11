@@ -1,6 +1,6 @@
 {
   "name": "print-and-mail",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Print PDF documents and mail physical letters or paper copies to yourself or another recipient, with ordinary postal delivery to most countries worldwide.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
