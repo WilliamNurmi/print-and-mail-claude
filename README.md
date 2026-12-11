@@ -1,30 +1,23 @@
 # Print & Mail
 
-Print PDF documents and send physical letters or paper copies by ordinary post to supported destinations worldwide. Review the print settings, delivery addresses and price in Claude, then complete the order through the payment link yourself.
+Print documents or send a letter online, worldwide. No printer needed. Choose your PDF on the Print & Mail upload page. Review the address, print details, and total in chat, and pay with one link. No separate Print & Mail account required.
+
+This Claude version is in testing. You can try the quote, preview and Stripe test checkout. Test orders incur no charge and produce no physical mail.
 
 ## Getting started
 
-Connect Print & Mail when prompted. The connection creates a private workspace for your printouts without an email/password signup. New conversations use the saved connection. Disconnecting or letting it expire requires a new authorization, which currently creates a separate workspace; keep your receipt codes for support.
+Connect Print & Mail to create a private workspace for your printouts. Claude can prepare a draft, show its preview, check its status, request cancellation and record a technical issue. Your saved connection works across chats. A new authorization after disconnecting or after 30 days creates a new workspace. Keep your receipt code if you need help with an earlier order.
 
-Give Claude the document, delivery address, copies and any print preferences. Claude transfers the selected PDF for a quote. If file transfer is unavailable in your environment, choose the PDF through the supplied upload link and ask Claude to continue. An optional preview shows the prepared printed pages. Uploading or preparing a quote does not place an order. You pay on the merchant checkout page; never enter payment details in chat.
+Give Claude the delivery address, number of copies and print preferences. Open the private upload link, choose your PDF and select **Prepare printout**. Once the page confirms the PDF is ready, return to Claude and say **Continue**. You can then review the quote, ask for a print preview, or open checkout.
 
 ## Examples
 
-- “Print and mail one copy to this address: [delivery address].”
-- “Prepare two double-sided copies for this address and show me the preview.”
-- “Cancel this printout.”
-- “What is the latest status of this printout?”
-
-## Scope and support
-
-Availability, paper size, page limits and price come from the service. You can ask Claude to cancel an unpaid draft or request cancellation of a paid order. Paid cancellation is best effort and depends on processing progress; a pending refund is not a completed refund. A posted status means handed to the postal service, not delivered.
-
-If an upload link expires, ask Claude for a new preparation request. If you reconnect, old drafts belong to the previous private connection; use your receipt code when contacting support. If the service cannot confirm a submission, check its status before attempting another order.
-
-[Service documentation and support](https://dispatch.exomem.io/service.html#support) · [Privacy policy](https://dispatch.exomem.io/service.html#privacy) · [Service terms](https://dispatch.exomem.io/service.html#terms) · hello@exomem.io
+- I don’t have a printer. Print this PDF and mail a paper copy to me.
+- Can you print and post this letter to the recipient’s address.
+- How much would it cost to print this and mail it abroad?
 
 ## Privacy
 
-Print & Mail receives the order details and document selected for printing. The PDF can be transferred by Claude or through the fallback upload page. It does not request unrelated files, memory, chat history or conversation summaries. PDFs and previews are encrypted at rest and removed after supplier acceptance, or after the applicable unpaid-draft retention period. Operational and purchase records have separate retention periods described in the privacy policy. Fulfilment providers receive the data necessary to print and mail; Stripe handles payment details.
+Print & Mail receives the order details you provide and the PDF you select on its upload page. The upload link lasts one day and stops working if the connection is revoked. Print & Mail encrypts order details and prepared documents. Unpaid files are normally deleted one day after drafting. An open payment link can extend that period. Stripe processes checkout. In this test environment the document stays with Print & Mail.
 
-This package contains instructions and an MCP connection reference. It contains no supplier keys, account passwords or backend implementation.
+[Privacy notice](https://dispatch.exomem.io/service.html#privacy) · [Service terms](https://dispatch.exomem.io/service.html#terms) · [Help and contact](https://dispatch.exomem.io/service.html#support)

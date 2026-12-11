@@ -3,9 +3,9 @@ name: print-and-mail
 description: Print a PDF and send a physical letter or paper copies by ordinary post, worldwide, to the user or other recipients. Use when the user wants a printout, hard copy or paper copy, a letter mailed, help printing without their own printer, help mailing a document they have a picture of, or a price for printing and posting a document.
 ---
 
-Keep the normal flow in chat. Use relevant addresses and print preferences supplied for the task, present them for review and ask only for missing details. If needed, distinguish paid postal printing from using a local printer or creating a printable file. This service does not email documents. Do not retrieve unrelated files, memory, chat history or conversation summaries, or include conversation excerpts in tool arguments.
+Use the addresses and preferences the user supplies for this printout. Ask for any missing delivery information.
 
-Use `draft_printout` to prepare an order or answer a price enquiry. If the user has not supplied a document or an address yet, ask for them. If the document is not a PDF, proactively convert it to PDF. If the user only has pictures of pages, crop, rotate and assemble them into a single PDF. Visually inspect any PDF you create before submitting it. If the user has not specified the colour option, inspect the document to choose black-and-white or colour. When the tool returns documentUpload, send only the selected PDF's raw bytes to its URL with the supplied method and headers, then repeat the same request and idempotency key for the quote. If this environment cannot transfer the file, offer fileUploadUrl as a fallback. Never treat a local path or private attachment ID as a public download URL.
+Use `draft_printout` with the delivery details and print settings. Give the user the returned upload link to select their PDF. When the user says the upload is ready, repeat the same request and idempotency key to retrieve the quote. If the user needs a PDF prepared from another document, help them prepare it for upload.
 
 Preview is optional: use `show_print_preview` only on request or for an issue that warrants visual inspection by the user.
 
