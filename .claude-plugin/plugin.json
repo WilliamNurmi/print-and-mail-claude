@@ -1,15 +1,15 @@
 {
   "name": "print-and-mail",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Print PDF documents and mail physical letters or paper copies to yourself or another recipient, with ordinary postal delivery to most countries worldwide.",
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
   "displayName": "Print & Mail",
   "author": {
-    "name": "Gevolut Oy",
-    "email": "hello@exomem.io"
+    "name": "Gevolut Oy"
   },
   "homepage": "https://print.exomem.io",
+  "privacyPolicyUrl": "https://github.com/WilliamNurmi/print-and-mail-claude#privacy",
+  "supportUrl": "https://dispatch.exomem.io/service.html#support",
   "license": "LicenseRef-Print-and-Mail",
   "keywords": [
     "print and mail",
